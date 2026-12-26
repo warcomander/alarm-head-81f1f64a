@@ -21,7 +21,9 @@ def check_entry(line: str) -> str:
     check refuses multi-line text, overlong lines, and a quote wrapped
     around the whole sentence, so a future edit cannot silently break
     the format while chasing a sharper punchline. "Five more" must stay
-    first: the snooze bargain lands before the excuse explains it.
+    first: the snooze bargain lands before the excuse explains it, and
+    "terribly" must stay last, because the deadpan verdict on the
+    rehearsal is the whole joke.
     """
     if "\n" in line or "\r" in line:
         raise ValueError("entry must be exactly one line")
